@@ -9,7 +9,7 @@ const setLang=l=>{root.dataset.lang=l;root.lang=l;
   all('option[data-hi]').forEach(o=>o.textContent=l==='hi'?o.dataset.hi:o.dataset.en)};
 all('.lang button').forEach(b=>b.addEventListener('click',()=>{const l=b.dataset.set;save(l);
   /* the cheque bounce guide has a separate page in each language */
-  if(kind==='cheque'&&l!==root.dataset.lang)location.href=l==='hi'?'cheque-bounce-kya-kare.html':'cheque-bounce-what-to-do.html';
+  if(kind==='cheque'&&l!==root.dataset.lang)location.href=l==='hi'?'/cheque-bounce-kya-kare':'/cheque-bounce-what-to-do';
   else setLang(l)}));
 setLang(root.dataset.lang);
 
